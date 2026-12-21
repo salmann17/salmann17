@@ -9,15 +9,17 @@
 
 </div>
 
-I'm a software engineer who builds backend services and the pipelines that carry them to production. That means I can follow a problem all the way down, from a slow endpoint to the query, the server, or the deployment behind it.
+<div align="center">
 
-I also build blockchain applications: a medical record system on Hyperledger Fabric, and an AI image generator that uses Solidity smart contracts to prove who created what.
+### One engineer, from the first line of code to production.
 
-Claude is a core part of how I work. I'm an expert user of it for tracing bugs, analyzing issues, and building faster, while staying in charge of the architecture and how the system behaves.
+Backend, DevOps, and blockchain in one pair of hands. Expert with Claude, so ideas ship faster.
 
-## What I work on
+</div>
 
-<img src="assets/impact.svg" width="100%" alt="Performance, real-time data, data at scale, reliable delivery, and blockchain" />
+## What you get
+
+<img src="assets/impact.svg" width="100%" alt="Slow to fast. Live, not later. Calm at scale. Ship on repeat. Proof built in." />
 
 ## How I ship
 
