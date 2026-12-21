@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Salman Alfarizi, Backend + DevOps Engineer in Surabaya, Indonesia" />
+<img src="assets/header.svg" width="100%" alt="Salman Alfarizi, Software Engineer in Surabaya, Indonesia" />
 
 <br/><br/>
 
@@ -9,13 +9,15 @@
 
 </div>
 
-I build backend services and the pipelines that carry them to production. That means I can follow a problem all the way down, from a slow endpoint to the query, the server, or the deployment behind it.
+I'm a software engineer who builds backend services and the pipelines that carry them to production. That means I can follow a problem all the way down, from a slow endpoint to the query, the server, or the deployment behind it.
+
+I also build blockchain applications: a medical record system on Hyperledger Fabric, and an AI image generator that uses Solidity smart contracts to prove who created what.
 
 Claude is a core part of how I work. I'm an expert user of it for tracing bugs, analyzing issues, and building faster, while staying in charge of the architecture and how the system behaves.
 
 ## What I work on
 
-<img src="assets/impact.svg" width="100%" alt="Performance, real-time data, data at scale, and reliable delivery" />
+<img src="assets/impact.svg" width="100%" alt="Performance, real-time data, data at scale, reliable delivery, and blockchain" />
 
 ## How I ship
 
@@ -23,7 +25,7 @@ Claude is a core part of how I work. I'm an expert user of it for tracing bugs, 
 
 ## Tech stack
 
-<img src="assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, Go, Laravel. Data and messaging: PostgreSQL, MySQL, ClickHouse, MQTT. DevOps: Jenkins, Argo CD, Docker, Grafana. Frontend and mobile: Next.js, React, Ionic. AI-assisted development: Claude, Claude Code." />
+<img src="assets/stack.svg" width="100%" alt="Backend: Java, Spring Boot, Go, Laravel. Data and messaging: PostgreSQL, MySQL, ClickHouse, MQTT. DevOps: Jenkins, Argo CD, Docker, Grafana. Frontend and mobile: Next.js, React, Ionic. Blockchain: Solidity, Hyperledger Fabric. AI-assisted development: Claude, Claude Code." />
 
 ## Featured projects
 
